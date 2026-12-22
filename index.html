@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B3D33" id="theme-color-meta">
+  <meta name="description" content="تلاوة - القرآن الكريم والأذكار ومواقيت الصلاة والاستماع، يعمل بدون إنترنت">
+  <title>تلاوة</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn" id="btn-back" aria-label="رجوع" hidden>&#8594;</button>
+    <h1 class="topbar-title" id="page-title">تلاوة</h1>
+    <button class="icon-btn" id="btn-install" hidden>تثبيت</button>
+  </header>
+
+  <main id="app" class="content" aria-live="polite"></main>
+
+  <nav class="bottom-nav" aria-label="القائمة الرئيسية">
+    <a href="#/" data-nav="home">الرئيسية</a>
+    <a href="#/quran" data-nav="quran">القرآن</a>
+    <a href="#/azkar" data-nav="azkar">الأذكار</a>
+    <a href="#/prayer" data-nav="prayer">الصلاة</a>
+    <a href="#/listen" data-nav="listen">الاستماع</a>
+  </nav>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script src="js/adhan.min.js"></script>
+  <script src="config.js"></script>
+  <script src="js/push.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

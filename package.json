@@ -1,0 +1,10 @@
+{
+  "name": "tilawa-web",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@upstash/redis": "^1.34.0",
+    "adhan": "^4.4.6",
+    "web-push": "^3.6.7"
+  }
+}
